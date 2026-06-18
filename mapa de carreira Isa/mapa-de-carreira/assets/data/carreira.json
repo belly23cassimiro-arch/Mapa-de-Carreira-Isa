@@ -1,0 +1,137 @@
+{
+  "seo": {
+    "title": "Isabelly Cassimiro | Mapa de Carreira em Tecnologia",
+    "description": "Mapa de carreira de Isabelly Cassimiro, com objetivos profissionais, trilha de aprendizagem, habilidades, idiomas e contatos.",
+    "author": "Isabelly Cassimiro",
+    "canonicalUrl": "https://exemplo.com/mapa-de-carreira/"
+  },
+  "profile": {
+    "name": "Isabelly Cassimiro",
+    "headline": "Desenvolvimento Web, Design e Comunicação",
+    "photo": "assets/images/profile.jpg",
+    "photoAlt": "Foto profissional de Isabelly",
+    "summary": "Tenho experiência na área de Desenvolvimento Web com Java, o que me permitiu desenvolver uma visão sobre criação de soluções digitais e trabalho em equipe, unir tecnologia, design e comunicação para criar experiências digitais intuitivas e agora estou desenvolvendo meu mapa de carreira para direcionar meu crescimento profissional para áreas que conectem estratégia, experiência do usuário e comunicação.",
+    "cvUrl": "https://canva.link/ia8zo2ull2axw2e"
+  },
+  "contacts": [
+    {
+      "label": "linkedin.com/in/isabellycassimiro",
+      "url": "https://www.linkedin.com/in/isabelly-cassimiro/"
+    },
+    {
+      "label": "github.com/isabellycassimiro",
+      "url": "https://github.com/belly23cassimiro-arch"
+    }
+  ],
+  "careerSteps": [
+    {
+      "title": "UX/UI Designer Júnior",
+      "description": "Criar interfaces digitais e entender como tornar produtos intuitivos e agradáveis para os usuários. Participar de decisões visuais e testes.",
+      "softSkills": [
+        "Comunicação clara para apresentar ideias.",
+        "Criatividade para propor soluções.",
+        "Organização para acompanhar entregas.",
+        "Escuta ativa para entender usuários."
+      ],
+      "roadmap": [
+        "Figma",
+        "Framework",
+        "Prototipagem",
+        "Design System",
+        "Pesquisa com Usuários"
+      ]
+    },
+    {
+      "title": "UX/UI Designer Pleno",
+      "description": "Conduzir decisões de experiência, apresentar propostas para equipe e validar soluções com usuários.",
+      "softSkills": [
+        "Apresentação de projetos.",
+        "Argumentação para defender decisões.",
+        "Trabalho em equipe.",
+        "Capacidade analítica."
+      ],
+      "roadmap": [
+        "UX Research",
+        "Testes de usabilidade",
+        "Design Thinking",
+        "Acessibilidade",
+        "Arquitetura da informação"
+      ]
+    },
+    {
+      "title": "Product Designer",
+      "description": "Atuar unindo experiência do usuário e objetivos do negócio. Participar de reuniões estratégicas e decisões do produto.",
+      "softSkills": [
+        "Comunicação com áreas diferentes.",
+        "Liderança em apresentações.",
+        "Negociação.",
+        "Visão estratégica."
+      ],
+      "roadmap": [
+        "Jornada do usuário",
+        "Storytelling",
+        "Prototipação avançada",
+        "Produto digital"
+      ]
+    },
+    {
+      "title": "Product Manager (PM)",
+      "description": "Definir direção do produto, conduzir reuniões, apresentar propostas e tomar decisões estratégicas.",
+      "softSkills": [
+        "Liderança de equipe.",
+        "Tomada de decisão",
+        "Comunicação.",
+        "Gestão de conflitos."
+      ],
+      "roadmap": [
+        "Gestão de produto",
+        "Roadmap",
+        "Análise de métricas",
+        "Metodologias ágeis"
+      ]
+    }
+  ],
+  "skillGroups": [
+    {
+      "title": "Design",
+      "skills": [
+        {
+          "name": "prototipagem e Ui design",
+          "level": 65
+        },
+        {
+          "name": "Figma",
+          "level": 75
+        }
+      ]
+    },
+    {
+      "title": "Comunicação",
+      "skills": [
+        {
+          "name": "Apresentação, Storytelling",
+          "level": 80
+        },
+        {
+          "name": "Liderança",
+          "level": 55
+        }
+      ]
+    }
+  ],
+  "otherSkills": [
+    "Pesquisa",
+    "Lógica",
+    "Documentacao"
+  ],
+  "languages": [
+    {
+      "name": "Portugues",
+      "level": "Nativo"
+    },
+    {
+      "name": "Ingles",
+        "level": "Tecnico"
+    }
+  ]
+}
